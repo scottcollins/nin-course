@@ -1,0 +1,403 @@
+./Absynth 6 FX.vst3
+./Absynth 6.vst3
+./Accusonus/ERA6_AudioCleanUpAssistant.vst3
+./Accusonus/ERA6_DeEsserPro.vst3
+./Accusonus/ERA6_NoiseRemoverPro.vst3
+./Accusonus/ERA6_ReverbRemoverPro.vst3
+./Acid V.vst3
+./Addictive Drums 2.vst3
+./Addictive Keys.vst3
+./Analog Lab V.vst3
+./ARP 2600 V3.vst3
+./Augmented BRASS.vst3
+./Augmented GRAND PIANO.vst3
+./Augmented MALLETS.vst3
+./Augmented STRINGS.vst3
+./Augmented VOICES.vst3
+./Augmented WOODWINDS.vst3
+./Augmented YANGTZE.vst3
+./Auto-Tune Access.vst3
+./B-3 V2.vst3
+./Bad Speaker.vst3
+./BASSROOM.vst3
+./Battery 4.vst3
+./BBC Symphony Orchestra.vst3
+./Bite.vst3
+./Bogren Digital/IRDX Studio.vst3
+./Brainworx/bx_boom V3.vst3
+./Brainworx/bx_boom.vst3
+./Brainworx/bx_cleansweep Pro.vst3
+./Brainworx/bx_cleansweep V2.vst3
+./Brainworx/bx_clipper.vst3
+./Brainworx/bx_console AMEK 200.vst3
+./Brainworx/bx_console Focusrite SC.vst3
+./Brainworx/bx_console N.vst3
+./Brainworx/bx_crispyscale.vst3
+./Brainworx/bx_crispytuner.vst3
+./Brainworx/bx_delay2500.vst3
+./Brainworx/bx_enhancer.vst3
+./Brainworx/bx_glue.vst3
+./Brainworx/bx_limiter True Peak.vst3
+./Brainworx/bx_masterdesk Classic.vst3
+./Brainworx/bx_masterdesk Pro.vst3
+./Brainworx/bx_masterdesk.vst3
+./Brainworx/bx_oberhausen.vst3
+./Brainworx/bx_opto.vst3
+./Brainworx/bx_refinement V3.vst3
+./Brainworx/bx_refinement.vst3
+./Brainworx/bx_rockrack V3 Player.vst3
+./Brainworx/bx_saturator V2.vst3
+./Brainworx/bx_solo.vst3
+./Brainworx/bx_subfilter.vst3
+./Brainworx/bx_subsynth.vst3
+./Brainworx/bx_XL V3.vst3
+./Buchla Easel V.vst3
+./Car Test.vst3
+./Choral.vst3
+./Clavinet V.vst3
+./CMI V.vst3
+./CP-70 V.vst3
+./CS-80 V4.vst3
+./CZ V.vst3
+./DecentSampler.vst3
+./Degrader.vst3
+./Devastor2.vst3
+./Dirt.vst3
+./Driver.vst3
+./DX7 V.vst3
+./elysia niveau filter.vst3
+./Emulator II V.vst3
+./Enhanced EQ.vst3
+./Excite Audio/Bloom Vocal Aether.vst3
+./Farfisa V.vst3
+./Flair.vst3
+./Flux/BitterSweet.vst3
+./Flux/StereoTool.vst3
+./FM8.vst3
+./Focusrite/fast-balancer.vst3
+./Focusrite/Focusrite Red 2 EQ.vst3
+./Focusrite/Focusrite Red 3 Compressor.vst3
+./Fosfat.vst3
+./Freak.vst3
+./Freakshow/Backmask.vst3
+./Freakshow/DreamEater.vst3
+./Freakshow/Dumpster Fire.vst3
+./Freakshow/MISHBY.vst3
+./Freakshow/MouthOfSorrow.vst3
+./Freakshow/PocketDimension.vst3
+./FreeAMP.vst3
+./Frohmager.vst3
+./Frontier.vst3
+./FXEQ.vst3
+./Guitar Rig 7.vst3
+./Heavyocity/Punish.vst3
+./Insight 2.vst3
+./Jun-6 V.vst3
+./Jup-8 V4.vst3
+./Jup-8000 V.vst3
+./Komplete Kontrol.vst3
+./Kontakt 8.vst3
+./KORG MS-20 V.vst3
+./Korvpressor.vst3
+./Marshall Silver Jubilee 2555.vst3
+./Maschine 3.vst3
+./Massive X.vst3
+./Massive XL.vst3
+./Massive.vst3
+./Matrix-12 V2.vst3
+./Mellotron V.vst3
+./Mini V4.vst3
+./MiniBrute V.vst3
+./MiniFreak V.vst3
+./Modular V3.vst3
+./Motion Harmonic.vst3
+./Nectar 4 Auto-Level.vst3
+./Nectar 4 Backer.vst3
+./Nectar 4 Breath Control.vst3
+./Nectar 4 Compressor.vst3
+./Nectar 4 DeEsser.vst3
+./Nectar 4 Delay.vst3
+./Nectar 4 Dimension.vst3
+./Nectar 4 Equalizer.vst3
+./Nectar 4 Gate.vst3
+./Nectar 4 Pitch.vst3
+./Nectar 4 Reverb.vst3
+./Nectar 4 Saturation.vst3
+./Nectar 4 Voices.vst3
+./Nectar 4.vst3
+./Neoverb.vst3
+./Neutron 4 Compressor.vst3
+./Neutron 4 Equalizer.vst3
+./Neutron 4 Exciter.vst3
+./Neutron 4 Gate.vst3
+./Neutron 4 Sculptor.vst3
+./Neutron 4 Transient Shaper.vst3
+./Neutron 4 Unmask.vst3
+./Neutron 4 Visual Mixer.vst3
+./Neutron 4.vst3
+./OmnivocalBeta.vst3
+./OP-Xa V.vst3
+./Opus.vst3
+./Ozone 11 Clarity.vst3
+./Ozone 11 Dynamic EQ.vst3
+./Ozone 11 Dynamics.vst3
+./Ozone 11 Equalizer.vst3
+./Ozone 11 Exciter.vst3
+./Ozone 11 Imager.vst3
+./Ozone 11 Impact.vst3
+./Ozone 11 Low End Focus.vst3
+./Ozone 11 Master Rebalance.vst3
+./Ozone 11 Match EQ.vst3
+./Ozone 11 Maximizer.vst3
+./Ozone 11 Spectral Shaper.vst3
+./Ozone 11 Stabilizer.vst3
+./Ozone 11 Vintage Compressor.vst3
+./Ozone 11 Vintage EQ.vst3
+./Ozone 11 Vintage Limiter.vst3
+./Ozone 11 Vintage Tape.vst3
+./Ozone 11.vst3
+./Ozone Imager 2.vst3
+./Passive EQ.vst3
+./Phasis.vst3
+./Piano V3.vst3
+./Pigments.vst3
+./Plugin Alliance/AMEK EQ 250.vst3
+./Plugin Alliance/elysia niveau filter.vst3
+./Plugin Alliance/Knif Audio Knifonium.vst3
+./Plugin Alliance/SPL Free Ranger.vst3
+./Plugin Alliance/Unfiltered Audio lo-fi-af.vst3
+./Prophet-5 V.vst3
+./Prophet-VS V.vst3
+./Pure LoFi.vst3
+./Raum.vst3
+./RC 24.vst3
+./RC 48.vst3
+./Reaktor 6.vst3
+./REAMP.vst3
+./Relab/LX480 Essentials.vst3
+./Relay.vst3
+./Replika XT.vst3
+./Replika.vst3
+./Rev PLATE-140.vst3
+./ROOTS Choral Fragments.vst3
+./ROOTS Dust Piano.vst3
+./ROOTS Untold Strings.vst3
+./RX 10 Breath Control.vst3
+./RX 10 Connect.vst3
+./RX 10 De-click.vst3
+./RX 10 De-clip.vst3
+./RX 10 De-crackle.vst3
+./RX 10 De-ess.vst3
+./RX 10 De-hum.vst3
+./RX 10 De-plosive.vst3
+./RX 10 De-reverb.vst3
+./RX 10 Guitar De-noise.vst3
+./RX 10 Monitor.vst3
+./RX 10 Mouth De-click.vst3
+./RX 10 Repair Assistant.vst3
+./RX 10 Spectral De-noise.vst3
+./RX 10 Voice De-noise.vst3
+./Sample Science/1960s Piano.vst3
+./Sample Science/606 Koncept.vst3
+./Sample Science/80s DrumStar.vst3
+./Sample Science/Analog Waveforms v2.vst3
+./Sample Science/Beskhu Upright Piano.vst3
+./Sample Science/Cassette Roads.vst3
+./Sample Science/Clean Electric Guitar.vst3
+./Sample Science/Cozy Piano.vst3
+./Sample Science/Crystal Harp v2.vst3
+./Sample Science/Deep Jupiter v1.1.vst3
+./Sample Science/Dirty ePiano.vst3
+./Sample Science/GB DrumBox.vst3
+./Sample Science/Gorilla Bass.vst3
+./Sample Science/Marimba Renaissance.vst3
+./Sample Science/Modular Drum Fusion.vst3
+./Sample Science/Modular Synth VCO.vst3
+./Sample Science/Nu Guzheng.vst3
+./Sample Science/Oberom.vst3
+./Sample Science/Organic Padscapes.vst3
+./Sample Science/Pianotone 600 v2.vst3
+./Sample Science/Resonance.vst3
+./Sample Science/Room Piano v3.vst3
+./Sample Science/Rusty Piano.vst3
+./Sample Science/Sitar Renaissance.vst3
+./Sample Science/Stylo Synthesis.vst3
+./Sample Science/Synthetic Vortices.vst3
+./Sample Science/Taiko Drums.vst3
+./Sample Science/The Gong.vst3
+./Sample Science/UltraBasic v2.vst3
+./Sample Science/Vibraphone Renaissance.vst3
+./Sample Science/Virtual Handpan.vst3
+./Sample Science/VR55 DrumComputer.vst3
+./Saturation Knob.vst3
+./SEM V3.vst3
+./SINE Player.vst3
+./Slate Digital/Fresh Air.vst3
+./Slate Digital/Heatwave.vst3
+./Softube/Bad Speaker.vst3
+./Softube/Marshall Silver Jubilee 2555.vst3
+./Softube/Saturation Knob.vst3
+./Softube/VCA Compressor.vst3
+./Softube/Wasted Space.vst3
+./Solid Bus Comp.vst3
+./Solid Dynamics.vst3
+./Solid EQ.vst3
+./Solina V2.vst3
+./Sonnox/Sonnox Soften.vst3
+./Sonnox/VoxD Thicken.vst3
+./Sonnox/VoxD Widen.vst3
+./Soundtoys/Crystallizer.vst3
+./Soundtoys/Decapitator.vst3
+./Soundtoys/Devil-Loc_Deluxe.vst3
+./Soundtoys/Devil-Loc.vst3
+./Soundtoys/EchoBoy.vst3
+./Soundtoys/EchoBoyJr.vst3
+./Soundtoys/EffectRack.vst3
+./Soundtoys/FilterFreak1.vst3
+./Soundtoys/FilterFreak2.vst3
+./Soundtoys/LittleAlterBoy.vst3
+./Soundtoys/LittleMicroShift.vst3
+./Soundtoys/LittlePlate.vst3
+./Soundtoys/LittlePrimalTap.vst3
+./Soundtoys/LittleRadiator.vst3
+./Soundtoys/MicroShift.vst3
+./Soundtoys/PanMan.vst3
+./Soundtoys/PhaseMistress.vst3
+./Soundtoys/PrimalTap.vst3
+./Soundtoys/Radiator.vst3
+./Soundtoys/SieQ.vst3
+./Soundtoys/SpaceBlender.vst3
+./Soundtoys/SuperPlate.vst3
+./Soundtoys/Tremolator.vst3
+./SpectraLayers.vst3
+./SPL Free Ranger.vst3
+./SQ80 V.vst3
+./Stage-73 V2.vst3
+./STARK.vst3
+./Steinberg/Backbone.vst3
+./Steinberg/Groove Agent SE.vst3
+./Steinberg/Groove Agent.vst3
+./Steinberg/HALion 7.vst3
+./Steinberg/HALion Sonic.vst3
+./Steinberg/Padshop.vst3
+./Steinberg/Retrologue.vst3
+./Steinberg/The Grand 3.vst3
+./Steinberg/WaveLab.vst3
+./Supercharger GT.vst3
+./Supercharger.vst3
+./Svep.vst3
+./Synchron Stage Reverb SO.vst3
+./Synclavier V.vst3
+./SyndtSphere.vst3
+./Synthi V.vst3
+./Synthx V.vst3
+./Texturize.vst3
+./Tonal Balance Control 2.vst3
+./Tonalic.vst3
+./Transient Master.vst3
+./Trash.vst3
+./U-he/BazilleCM.vst3
+./U-he/Diva.vst3
+./U-he/Podolski.vst3
+./U-he/Protoverb.vst3
+./U-he/TripleCheese.vst3
+./U-he/TyrellN6.vst3
+./U-he/Zebra2.vst3
+./U-he/ZebraCM.vst3
+./U-he/ZebraHZ.vst3
+./U-he/Zebralette3.vst3
+./UAD Native/Channel Strip and Preamp/uaudio_610_a.vst3
+./UAD Native/Channel Strip and Preamp/uaudio_610_b.vst3
+./UAD Native/Channel Strip and Preamp/uaudio_century_channel_strip.vst3
+./UAD Native/Channel Strip and Preamp/uaudio_helios_type_69.vst3
+./UAD Native/Channel Strip and Preamp/uaudio_neve_1073.vst3
+./UAD Native/Compressors and Limiters/uaudio_175_b.vst3x.vst3
+./UAD Native/Compressors and Limiters/uaudio_176.vst3
+./UAD Native/Compressors and Limiters/uaudio_teletronix_la-2.vst3
+./UAD Native/Compressors and Limiters/uaudio_teletronix_la-2a_gray.vst3
+./UAD Native/Compressors and Limiters/uaudio_teletronix_la-2a_silver.vst3
+./UAD Native/Compressors and Limiters/uaudio_teletronix_la-2a_tc.vst3
+./UAD Native/Compressors and Limiters/uaudio_ua_1176_rev_a.vst3
+./UAD Native/Compressors and Limiters/uaudio_ua_1176.vst3
+./UAD Native/Compressors and Limiters/uaudio_ua_1176ae.vst3
+./UAD Native/Compressors and Limiters/uaudio_ua_1176ln_rev_e.vst3
+./UAD Native/Delay and Modulation/uaudio_cooper_time_cube.vst3
+./UAD Native/Delay and Modulation/uaudio_galaxy_tape_echo.vst3
+./UAD Native/Equalizers/uaudio_pultec_eqp-1a.vst3
+./UAD Native/Equalizers/uaudio_pultec_hlf-3c.vst3
+./UAD Native/Equalizers/uaudio_pultec_meq-5.vst3
+./UAD Native/Guitar and Bass/uaudio_lion_amp.vst3
+./UAD Native/Guitar and Bass/uaudio_showtime_amp.vst3
+./UAD Native/Instruments/uaudio_minimoog.vst3
+./UAD Native/Instruments/uaudio_polymax.vst3
+./UAD Native/Reverb and Room/uaudio_pure_plate.vst3
+./UAD Native/Tape and Saturation/uaudio_oxide_tape.vst3
+./UAD Native/Tape and Saturation/uaudio_verve_essentials.vst3
+./Universal Audio/Channel Strip and Preamp/UAD Century Tube Channel Strip.vst3
+./Universal Audio/Channel Strip and Preamp/UAD Helios Type 69.vst3
+./Universal Audio/Channel Strip and Preamp/UAD Neve 1073.vst3
+./Universal Audio/Channel Strip and Preamp/UAD Precision Channel Strip.vst3
+./Universal Audio/Channel Strip and Preamp/UAD UA 610-A.vst3
+./Universal Audio/Channel Strip and Preamp/UAD UA 610-B.vst3
+./Universal Audio/Channel Strip and Preamp/UAD V76 Preamp.vst3
+./Universal Audio/Compressors and Limiters/UAD Teletronix LA-2.vst3
+./Universal Audio/Compressors and Limiters/UAD Teletronix LA-2A Gray.vst3
+./Universal Audio/Compressors and Limiters/UAD Teletronix LA-2A Legacy.vst3
+./Universal Audio/Compressors and Limiters/UAD Teletronix LA-2A Silver.vst3
+./Universal Audio/Compressors and Limiters/UAD UA 1176 Rev A.vst3
+./Universal Audio/Compressors and Limiters/UAD UA 1176AE.vst3
+./Universal Audio/Compressors and Limiters/UAD UA 1176LN Legacy.vst3
+./Universal Audio/Compressors and Limiters/UAD UA 1176LN Rev E.vst3
+./Universal Audio/Compressors and Limiters/UAD UA 1176SE Legacy.vst3
+./Universal Audio/Compressors and Limiters/UAD UA 175-B.vst3
+./Universal Audio/Compressors and Limiters/UAD UA 176.vst3
+./Universal Audio/Delay and Modulation/UAD Cooper Time Cube.vst3
+./Universal Audio/Delay and Modulation/UAD Galaxy Tape Echo.vst3
+./Universal Audio/Delay and Modulation/UAD Precision Delay Mod L.vst3
+./Universal Audio/Delay and Modulation/UAD Precision Delay Mod.vst3
+./Universal Audio/Equalizers/UAD Helios Type 69 Legacy.vst3
+./Universal Audio/Equalizers/UAD Neve 1073 Legacy.vst3
+./Universal Audio/Equalizers/UAD Neve 1073SE Legacy.vst3
+./Universal Audio/Equalizers/UAD Pultec EQP-1A Legacy.vst3
+./Universal Audio/Equalizers/UAD Pultec EQP-1A.vst3
+./Universal Audio/Equalizers/UAD Pultec HLF-3C.vst3
+./Universal Audio/Equalizers/UAD Pultec MEQ-5.vst3
+./Universal Audio/Equalizers/UAD Pultec-Pro Legacy.vst3
+./Universal Audio/Guitar and Bass/UAD Ampeg SVTVR Classic.vst3
+./Universal Audio/Guitar and Bass/UAD Diezel VH4.vst3
+./Universal Audio/Guitar and Bass/UAD Fender 55 Tweed Deluxe.vst3
+./Universal Audio/Guitar and Bass/UAD Marshall Plexi Classic.vst3
+./Universal Audio/Guitar and Bass/UAD Raw.vst3
+./Universal Audio/Pitch Correction/UAD Auto-Tune Realtime Advanced.vst3
+./Universal Audio/Reverb and Room/UAD Precision Reflection Engine.vst3
+./Universal Audio/Reverb and Room/UAD Pure Plate.vst3
+./Universal Audio/Reverb and Room/UAD RealVerb-Pro.vst3
+./Universal Audio/Tape and Saturation/UAD Oxide Tape.vst3
+./Universal Audio/UAD Console/Console Recall.vst3
+./UVI Tape Chorus.vst3
+./UVI Tape Color.vst3
+./UVI Tape Delay.vst3
+./UVI Tape Flanger.vst3
+./UVIWorkstation.vst3
+./Valhalla/ValhallaFreqEcho.vst3
+./Valhalla/ValhallaSpaceModulator.vst3
+./Valhalla/ValhallaSupermassive.vst3
+./Vari Comp.vst3
+./VC 160.vst3
+./VC 2A.vst3
+./VC 76.vst3
+./VCA Compressor.vst3
+./Vienna Ensemble.vst3
+./Vienna Symphonic Orchestra/Synchron Stage Reverb SO.vst3
+./Vienna Synchron Player Surround.vst3
+./Vienna Synchron Player.vst3
+./Vinyl.vst3
+./Vital.vst3
+./Vocal Doubler.vst3
+./VocalSynth 2.vst3
+./Vocoder V.vst3
+./VOX Continental V2.vst3
+./VoxD Thicken.vst3
+./VoxD Widen.vst3
+./Wasted Space.vst3
+./Wurli V3.vst3

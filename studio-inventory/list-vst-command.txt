@@ -1,0 +1,4 @@
+# Get VST3 files
+
+find . -name "*.vst3" -prune -print | sort > /Users/Scott/Documents/ChatGPT/NIN\ Track\ Construction\ Tutorials/vst-list.txt
+
